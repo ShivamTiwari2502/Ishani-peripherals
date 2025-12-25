@@ -1,0 +1,8 @@
+
+{
+  "name": "Ishani Peripherals",
+  "description": "Premium supplier of new and refurbished laptops, IT components, and enterprise server solutions with professional CCTV installation services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
